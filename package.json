@@ -4,7 +4,7 @@
   "private": true,
   "dependencies": {
     "@react-bootstrap/pagination": "^1.0.0",
-    "axios": "^0.18.0",
+    "axios": "^0.33.0",
     "babel-polyfill": "^6.23.0",
     "classnames": "^2.2.6",
     "fdns-ui-react": "^0.5.5",
